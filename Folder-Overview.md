@@ -15,10 +15,3 @@ The structure is organised as follows (or at least the main files, there are muc
       |-- lib_search.py   --> fuzzywuzzy, search words, find the match in the database 
       |-- lib_database.py --> cope with database (sqlite)
 ```
-
-## GENERAL STRUCTURE
-The map page uses Leaflet and Bootstrap for the graphic, and basically have a form which handles the different search types (single address, path, and settings as boat, tide, walking, etc..). 
-The form is sent to the python-flask back end which interprets and deal with what has to be done, and answer back with a dictionary. 
-
-## and the rest?
-More info will follow later
