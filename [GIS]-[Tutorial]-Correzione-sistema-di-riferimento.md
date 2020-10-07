@@ -11,16 +11,16 @@ Per ora trasformiamo il sistema da QGIS (non da codice) per essere sicuri.
 
 Da QGIS vai su `Setting --> Custom CRS `
 
-![custom_crs](https://github.com/freerafiki/Venessia4Working/blob/master/imgwiki/custom_crs.png =250x)
+<img src="https://github.com/freerafiki/Venessia4Working/blob/master/imgwiki/custom_crs.png" alt="custom_crs" width="30%" margin: auto/>
 
 Una volta definito il tuo custom crs, lo scegli dalle proprieta' del progetto
 
-![proj_prop](https://github.com/freerafiki/Venessia4Working/blob/master/imgwiki/proj_prop.png =250x)
+<img src="https://github.com/freerafiki/Venessia4Working/blob/master/imgwiki/proj_prop.png" alt="proj_prop" width="30%" margin: auto/>
 
 Una volta finito, esportare/salvare il layer (non il progetto), cliccando con il tasto destro sul layer e scegliendo `Save As` o `Export-->Save Features As` e scegliendo dentro `ESRI Shapefile`
 
 **!IMPORTANT:** l'export a volte non mette automaticamente il CRS, quindi bisogna manualmente settare il CRS appena creato (Altrimenti lo esporta nell'altro e impazzisci)
 
-![export](https://github.com/freerafiki/Venessia4Working/blob/master/imgwiki/save_as.png=250x)
+<img src="https://github.com/freerafiki/Venessia4Working/blob/master/imgwiki/save_as.png" alt="export" width="30%" margin: auto/>
 
 Finito!
