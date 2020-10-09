@@ -12,17 +12,21 @@ Di seguito quindi le istruzioni su come fare per ottenere ciò!
 ### Aggiornamento del grafo
 Qua i passaggi se si vuole semplicemente aggiornare il grafo
 1. modifiche del grafo effettuate SOLO nella branch update_grafo
-2. merge update_grafo in master
+```
+git push update_grafo
+```
+2. Aggiorna il [project del grafo](https://github.com/Lychfindel/v4w_website/projects/7) spostando la issue relativa nella colonna "in update_grafo" o aggiungendo a quella colonna una nota.
+3. merge update_grafo in master
 ```
 git checkout master
 git merge update_grafo
 ```
-3. merge update_grafo in dev
+4. merge update_grafo in dev
 ```
 git checkout dev
 git merge update_grafo
 ```
-4. Se stai lavorando in una branch diversa fai il merge di update_grafo anche nella tua branch
+5. Se stai lavorando in una branch diversa fai il merge di update_grafo anche nella tua branch
 
 In questo modo la branch update grafo sarà sempre al passo con master e le altre branch avranno anche loro i nuovi grafi
 ### Merge su master
